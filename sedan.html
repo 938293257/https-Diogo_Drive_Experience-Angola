@@ -1,0 +1,1949 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Diogo Drive Angola | Frota Premium de Luxo</title>
+    
+    <!-- SEO Meta -->
+    <meta name="description" content="A maior frota de veículos premium de Angola. Mais de 50 carros de luxo, supercarros e SUVs disponíveis para test drive em Luanda.">
+    <meta name="keywords" content="carros luxo Angola, test drive Luanda, Range Rover, Mercedes, BMW, Audi, Porsche, Ferrari, Lexus, Rolls Royce">
+    <meta name="author" content="Diogo Drive Experience">
+    <meta name="theme-color" content="#e63946">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Diogo Drive Angola - Frota Premium de Luxo">
+    <meta property="og:description" content="A maior frota de veículos premium de Angola. Agende seu test drive hoje!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1494976388531-d1058494cdd8">
+    <meta property="og:url" content="https://diogodrive.ao">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #e63946;
+            --primary-dark: #b91c1c;
+            --primary-glow: rgba(230, 57, 70, 0.4);
+            --dark-bg: #050505;
+            --dark-soft: #0a0a0a;
+            --card-bg: #111111;
+            --text-light: #ffffff;
+            --text-dim: #a0a0a0;
+            --text-darker: #666666;
+            --border: rgba(255,255,255,0.08);
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+            --shadow-sm: 0 10px 20px -8px rgba(0, 0, 0, 0.6);
+            --header-height: 80px;
+            --header-height-mobile: 70px;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        html { 
+            scroll-behavior: smooth;
+            scroll-padding-top: var(--header-height);
+            font-size: 16px;
+        }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: linear-gradient(135deg, var(--dark-bg) 0%, var(--dark-soft) 100%);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        }
+
+        @media (min-width: 768px) {
+            .container { 
+                padding: 0 30px; 
+            }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { 
+            width: 6px; 
+            height: 6px; 
+        }
+        ::-webkit-scrollbar-track { 
+            background: var(--dark-bg); 
+        }
+        ::-webkit-scrollbar-thumb { 
+            background: var(--primary); 
+            border-radius: 10px; 
+        }
+        ::-webkit-scrollbar-thumb:hover { 
+            background: var(--primary-dark); 
+        }
+
+        /* Header */
+        .main-header {
+            padding: 15px 0;
+            background: rgba(5, 5, 5, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+            height: var(--header-height-mobile);
+        }
+
+        @media (min-width: 1024px) {
+            .main-header {
+                padding: 20px 0;
+                height: var(--header-height);
+            }
+        }
+
+        .main-header.scrolled { 
+            background: rgba(5, 5, 5, 0.98);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .nav-wrapper { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            height: 100%;
+        }
+        
+        .logo { 
+            font-family: 'Syncopate', sans-serif; 
+            font-size: 1.2rem; 
+            color: white;
+            text-decoration: none;
+            letter-spacing: 1px;
+            line-height: 1;
+            z-index: 1001;
+        }
+
+        @media (min-width: 768px) {
+            .logo { 
+                font-size: 1.3rem; 
+            }
+        }
+
+        .logo span { 
+            color: var(--primary); 
+        }
+
+        /* Menu Desktop */
+        .nav-links { 
+            display: none; 
+        }
+
+        @media (min-width: 1024px) {
+            .nav-links { 
+                display: flex; 
+                list-style: none; 
+                gap: 30px; 
+                align-items: center; 
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .nav-links { 
+                gap: 40px; 
+            }
+        }
+        
+        .nav-links a { 
+            text-decoration: none; 
+            color: var(--text-dim); 
+            font-weight: 600; 
+            font-size: 0.8rem; 
+            text-transform: uppercase; 
+            letter-spacing: 1.2px;
+            transition: var(--transition);
+            position: relative;
+            white-space: nowrap;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active { 
+            color: var(--primary); 
+        }
+
+        .btn-cta-nav {
+            background: var(--primary);
+            color: white !important;
+            padding: 10px 20px !important;
+            border-radius: 50px;
+            font-weight: 700 !important;
+            box-shadow: 0 5px 15px var(--primary-glow);
+        }
+        
+        .btn-cta-nav:hover::after {
+            width: 0 !important;
+        }
+
+        /* Menu Mobile */
+        .mobile-menu-btn {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 10px;
+        }
+
+        @media (min-width: 1024px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        .mobile-menu-btn span {
+            width: 30px;
+            height: 2px;
+            background: white;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .mobile-menu-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(8px, -8px);
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: var(--header-height-mobile);
+            left: -100%;
+            width: 100%;
+            height: calc(100vh - var(--header-height-mobile));
+            background: rgba(5, 5, 5, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: left 0.4s ease;
+            z-index: 999;
+            padding: 30px 20px;
+            overflow-y: auto;
+            border-top: 1px solid var(--border);
+        }
+
+        .mobile-menu.active {
+            left: 0;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .mobile-menu a {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            padding: 15px 20px;
+            display: block;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .mobile-menu a:active,
+        .mobile-menu a.active {
+            background: rgba(230, 57, 70, 0.1);
+            color: var(--primary);
+            padding-left: 30px;
+        }
+
+        .mobile-menu .btn-cta-nav {
+            background: var(--primary);
+            color: white !important;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .mobile-menu .btn-cta-nav:active {
+            background: var(--primary-dark);
+        }
+
+        /* Header Stats */
+        .header-stats {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .header-stats {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                margin-left: 15px;
+                padding-left: 15px;
+                border-left: 1px solid var(--border);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .header-stats {
+                gap: 20px;
+                margin-left: 20px;
+                padding-left: 20px;
+            }
+        }
+
+        .stat-item { 
+            text-align: center; 
+        }
+
+        .stat-value { 
+            font-size: 1rem; 
+            font-weight: 800; 
+            color: var(--primary); 
+        }
+
+        @media (min-width: 1024px) {
+            .stat-value { 
+                font-size: 1.1rem; 
+            }
+        }
+
+        .stat-label { 
+            font-size: 0.55rem; 
+            text-transform: uppercase; 
+            color: var(--text-darker); 
+        }
+
+        @media (min-width: 1024px) {
+            .stat-label { 
+                font-size: 0.6rem; 
+            }
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: calc(100vh - var(--header-height-mobile));
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: var(--header-height-mobile);
+            background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.7) 100%), 
+                        url('https://efmsitetlogbrs1storep.blob.core.windows.net/ticketlog/uploads/2022/08/shutterstock_1906135519-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+            padding: 40px 0;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-section {
+                min-height: 85vh;
+                margin-top: var(--header-height);
+                background-attachment: fixed;
+                padding: 0;
+            }
+        }
+
+        .hero-content { 
+            max-width: 100%;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .hero-content { 
+                max-width: 800px;
+                text-align: left;
+            }
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: rgba(230, 57, 70, 0.1);
+            border: 1px solid var(--primary);
+            padding: 6px 15px;
+            border-radius: 50px;
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            letter-spacing: 1.5px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-badge {
+                padding: 8px 20px;
+                font-size: 0.7rem;
+                margin-bottom: 25px;
+            }
+        }
+
+        .hero-section h1 {
+            font-family: 'Syncopate', sans-serif;
+            font-size: clamp(2rem, 8vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-section h1 {
+                margin-bottom: 25px;
+            }
+        }
+
+        .hero-section h1 span { 
+            color: var(--primary);
+            display: inline-block;
+            animation: glow 3s infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { text-shadow: 0 0 10px var(--primary-glow); }
+            50% { text-shadow: 0 0 30px var(--primary); }
+        }
+
+        .hero-section p { 
+            color: var(--text-dim); 
+            font-size: 1rem;
+            max-width: 100%;
+            margin-bottom: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-section p { 
+                font-size: 1.1rem;
+                max-width: 600px;
+                margin-bottom: 30px;
+            }
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            padding: 14px 25px;
+            border-radius: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .btn-primary {
+                padding: 16px 35px;
+                font-size: 0.9rem;
+                gap: 10px;
+            }
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+            background: var(--primary-dark);
+        }
+
+        @media (min-width: 1024px) {
+            .btn-primary:hover {
+                background: transparent;
+                border-color: var(--primary);
+                transform: translateY(-3px);
+                box-shadow: 0 10px 20px var(--primary-glow);
+            }
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 40px 20px;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin: 40px 0 30px;
+        }
+
+        @media (min-width: 480px) {
+            .stats-bar {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+                padding: 40px 0;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .stats-bar {
+                gap: 30px;
+                margin: 60px 0;
+            }
+        }
+
+        .stats-item { 
+            text-align: center;
+            padding: 10px;
+        }
+
+        .stats-number {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        @media (min-width: 768px) {
+            .stats-number {
+                font-size: 2.5rem;
+            }
+        }
+
+        .stats-label {
+            color: var(--text-dim);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (min-width: 768px) {
+            .stats-label {
+                font-size: 0.8rem;
+            }
+        }
+
+        /* Filter Section */
+        .filter-section { 
+            padding: 40px 0 20px; 
+            text-align: center; 
+        }
+
+        @media (min-width: 768px) {
+            .filter-section { 
+                padding: 60px 0 40px; 
+            }
+        }
+        
+        .filter-title { 
+            font-family: 'Syncopate', sans-serif; 
+            font-size: 1.5rem; 
+            margin-bottom: 15px; 
+        }
+
+        @media (min-width: 768px) {
+            .filter-title { 
+                font-size: 2rem; 
+                margin-bottom: 20px; 
+            }
+        }
+        
+        .filter-subtitle {
+            color: var(--text-dim);
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 768px) {
+            .filter-subtitle {
+                margin-bottom: 30px;
+                font-size: 1.1rem;
+            }
+        }
+        
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        @media (min-width: 768px) {
+            .filter-tabs {
+                gap: 15px;
+                margin-bottom: 40px;
+            }
+        }
+
+        .tab-btn {
+            background: #111;
+            border: 1px solid var(--border);
+            color: var(--text-dim);
+            padding: 8px 16px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            white-space: nowrap;
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 480px) {
+            .tab-btn {
+                padding: 10px 20px;
+                font-size: 0.75rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .tab-btn {
+                padding: 12px 28px;
+                font-size: 0.85rem;
+            }
+        }
+
+        .tab-btn:active {
+            transform: scale(0.95);
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        @media (min-width: 1024px) {
+            .tab-btn:hover {
+                background: var(--primary);
+                color: white;
+                border-color: var(--primary);
+                transform: translateY(-2px);
+                box-shadow: 0 10px 20px var(--primary-glow);
+            }
+        }
+
+        /* Car Grid */
+        .car-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding-bottom: 40px;
+        }
+
+        @media (min-width: 480px) {
+            .car-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .car-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+                padding-bottom: 80px;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .car-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .car-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: var(--transition);
+            position: relative;
+            cursor: pointer;
+            animation: fadeInUp 0.6s ease-out;
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .car-card {
+                border-radius: 20px;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .car-card:active {
+            transform: scale(0.98);
+        }
+
+        @media (min-width: 1024px) {
+            .car-card:hover {
+                transform: translateY(-10px);
+                border-color: var(--primary);
+                box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            }
+        }
+
+        .car-image-box { 
+            height: 180px; 
+            position: relative; 
+            overflow: hidden; 
+        }
+
+        @media (min-width: 480px) {
+            .car-image-box { 
+                height: 200px; 
+            }
+        }
+
+        @media (min-width: 768px) {
+            .car-image-box { 
+                height: 220px; 
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .car-image-box { 
+                height: 250px; 
+            }
+        }
+        
+        .car-image { 
+            width: 100%; 
+            height: 100%; 
+            background-size: cover; 
+            background-position: center; 
+            transition: transform 0.8s ease;
+        }
+        
+        .car-card:active .car-image,
+        .car-card:hover .car-image { 
+            transform: scale(1.05); 
+        }
+
+        .price-tag {
+            position: absolute;
+            bottom: 10px; 
+            left: 10px;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            padding: 5px 10px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.7rem;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .price-tag {
+                bottom: 15px; 
+                left: 15px;
+                padding: 8px 15px;
+                font-size: 0.85rem;
+            }
+        }
+
+        .car-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            opacity: 0;
+            transition: opacity 0.3s;
+            display: flex;
+            align-items: flex-end;
+            padding: 15px;
+        }
+
+        .car-card:active .car-overlay,
+        .car-card:hover .car-overlay {
+            opacity: 1;
+        }
+
+        .car-overlay span {
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .car-details { 
+            padding: 15px; 
+        }
+
+        @media (min-width: 768px) {
+            .car-details { 
+                padding: 25px; 
+            }
+        }
+        
+        .car-category { 
+            color: var(--primary); 
+            font-size: 0.6rem; 
+            font-weight: 800; 
+            text-transform: uppercase; 
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        @media (min-width: 768px) {
+            .car-category { 
+                font-size: 0.7rem; 
+                margin-bottom: 8px;
+            }
+        }
+        
+        .car-name { 
+            font-size: 1.1rem; 
+            margin-bottom: 10px; 
+            font-weight: 800; 
+            line-height: 1.3;
+        }
+
+        @media (min-width: 768px) {
+            .car-name { 
+                font-size: 1.4rem; 
+                margin-bottom: 15px; 
+            }
+        }
+
+        .car-specs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 15px;
+            padding-top: 10px;
+            border-top: 1px solid var(--border);
+        }
+
+        @media (min-width: 768px) {
+            .car-specs {
+                gap: 12px;
+                margin-bottom: 20px;
+                padding-top: 15px;
+            }
+        }
+
+        .spec-item { 
+            display: flex; 
+            align-items: center; 
+            gap: 5px; 
+            font-size: 0.7rem; 
+            color: var(--text-dim); 
+        }
+
+        @media (min-width: 768px) {
+            .spec-item { 
+                gap: 8px; 
+                font-size: 0.85rem; 
+            }
+        }
+
+        .spec-item i { 
+            color: var(--primary); 
+            font-size: 0.8rem; 
+            width: 14px;
+        }
+
+        @media (min-width: 768px) {
+            .spec-item i { 
+                font-size: 0.9rem; 
+                width: 16px;
+            }
+        }
+
+        .btn-book {
+            width: 100%;
+            padding: 12px;
+            background: transparent;
+            border: 1px solid var(--primary);
+            color: white;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .btn-book {
+                padding: 14px;
+                font-size: 0.85rem;
+            }
+        }
+
+        .btn-book:active {
+            background: var(--primary);
+            transform: scale(0.98);
+        }
+
+        @media (min-width: 1024px) {
+            .btn-book:hover { 
+                background: var(--primary); 
+                transform: translateY(-2px);
+                box-shadow: 0 10px 20px var(--primary-glow);
+            }
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%;
+            background: rgba(0,0,0,0.98);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            z-index: 2000;
+            padding: 10px;
+            overflow-y: auto;
+            align-items: flex-start;
+            justify-content: center;
+        }
+
+        @media (min-width: 768px) {
+            .modal-overlay {
+                padding: 20px;
+                align-items: center;
+            }
+        }
+
+        .modal-container {
+            max-width: 1100px;
+            width: 100%;
+            margin: 20px auto;
+            background: #0d0d0d;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            position: relative;
+            animation: modalFadeIn 0.3s ease-out;
+        }
+
+        @media (min-width: 768px) {
+            .modal-container {
+                border-radius: 30px;
+                flex-direction: row;
+                margin: 0 auto;
+            }
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 10px; 
+            right: 10px;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid var(--border);
+            color: white;
+            width: 36px; 
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 10;
+            font-size: 1rem;
+            transition: var(--transition);
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .modal-close {
+                top: 20px; 
+                right: 20px;
+                width: 40px; 
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+
+        .modal-close:active {
+            background: var(--primary);
+            transform: rotate(90deg);
+        }
+
+        @media (min-width: 1024px) {
+            .modal-close:hover {
+                background: var(--primary);
+                transform: rotate(90deg);
+            }
+        }
+
+        .modal-media { 
+            height: 250px;
+            background-size: cover; 
+            background-position: center; 
+            position: relative;
+        }
+
+        @media (min-width: 480px) {
+            .modal-media { 
+                height: 300px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .modal-media { 
+                width: 50%;
+                height: auto;
+                min-height: 500px;
+            }
+        }
+
+        .modal-media::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(230,57,70,0.2), transparent);
+        }
+
+        .modal-content { 
+            padding: 30px 20px; 
+        }
+
+        @media (min-width: 768px) {
+            .modal-content { 
+                width: 50%;
+                padding: 50px; 
+            }
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        @media (min-width: 768px) {
+            .modal-title {
+                font-size: 2rem;
+            }
+        }
+
+        .modal-category {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+        }
+
+        @media (min-width: 768px) {
+            .modal-category {
+                margin-bottom: 25px;
+                font-size: 0.8rem;
+            }
+        }
+
+        .modal-price {
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .modal-price {
+                font-size: 1.5rem;
+                margin-bottom: 30px;
+            }
+        }
+
+        .form-group { 
+            margin-bottom: 15px; 
+        }
+
+        @media (min-width: 768px) {
+            .form-group { 
+                margin-bottom: 20px; 
+            }
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 0.65rem;
+            color: var(--text-darker);
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        @media (min-width: 768px) {
+            .form-group label {
+                font-size: 0.7rem;
+                margin-bottom: 8px;
+            }
+        }
+
+        .form-control {
+            width: 100%;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 12px 15px;
+            color: white;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        @media (min-width: 768px) {
+            .form-control {
+                padding: 15px;
+                font-size: 1rem;
+            }
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            border-color: #25D366;
+            margin-top: 5px;
+        }
+
+        .btn-whatsapp:active {
+            background: transparent;
+            color: #25D366;
+        }
+
+        @media (min-width: 1024px) {
+            .btn-whatsapp:hover {
+                background: transparent;
+                color: #25D366;
+            }
+        }
+
+        .modal-note {
+            font-size: 0.65rem;
+            color: #444;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .modal-note {
+                font-size: 0.7rem;
+            }
+        }
+
+        /* Loading Spinner */
+        .loading-spinner {
+            display: none;
+            width: 40px;
+            height: 40px;
+            border: 3px solid var(--border);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @media (min-width: 768px) {
+            .loading-spinner {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Toast Notification */
+        .toast-notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            left: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            z-index: 9999;
+            display: none;
+            animation: slideInUp 0.3s ease-out;
+            box-shadow: var(--shadow);
+            text-align: center;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 480px) {
+            .toast-notification {
+                left: auto;
+                right: 30px;
+                min-width: 300px;
+                text-align: left;
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Footer */
+        footer { 
+            padding: 40px 0; 
+            border-top: 1px solid var(--border); 
+            text-align: center; 
+            background: #050505;
+        }
+
+        @media (min-width: 768px) {
+            footer { 
+                padding: 60px 0; 
+            }
+        }
+        
+        .social-icons { 
+            display: flex; 
+            justify-content: center; 
+            gap: 12px; 
+            margin-bottom: 20px; 
+            flex-wrap: wrap;
+        }
+
+        @media (min-width: 768px) {
+            .social-icons { 
+                gap: 20px; 
+                margin-bottom: 30px; 
+            }
+        }
+        
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background: #111;
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dim);
+            font-size: 1rem;
+            transition: var(--transition);
+            text-decoration: none;
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .social-icons a {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+        }
+        
+        .social-icons a:active { 
+            background: var(--primary); 
+            color: white;
+            transform: scale(0.95);
+        }
+
+        @media (min-width: 1024px) {
+            .social-icons a:hover { 
+                background: var(--primary); 
+                color: white;
+                transform: translateY(-3px);
+            }
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            padding: 0 15px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-links {
+                gap: 30px;
+                margin-bottom: 30px;
+            }
+        }
+
+        .footer-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 0.8rem;
+            transition: var(--transition);
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 768px) {
+            .footer-links a {
+                font-size: 0.85rem;
+            }
+        }
+
+        .footer-links a:active {
+            color: var(--primary);
+        }
+
+        @media (min-width: 1024px) {
+            .footer-links a:hover {
+                color: var(--primary);
+            }
+        }
+
+        .copyright { 
+            color: var(--text-darker); 
+            font-size: 0.7rem; 
+            padding: 0 15px;
+        }
+
+        @media (min-width: 768px) {
+            .copyright { 
+                font-size: 0.8rem; 
+            }
+        }
+
+        /* Empty State */
+        .empty-state {
+            grid-column: 1/-1;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .empty-state i {
+            font-size: 3rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .empty-state i {
+                font-size: 4rem;
+            }
+        }
+
+        .empty-state h3 {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .empty-state h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">DIOGO<span>DRIVE</span></a>
+            
+            <!-- Desktop Menu -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="sedan.html">Frota</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="sobre.html">Contactos</a></li>
+                <li><a href="https://wa.me/244958480438" class="btn-cta-nav" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Consultor VIP
+                </a></li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Header Stats -->
+            <div class="header-stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="totalCarros">48</div>
+                    <div class="stat-label">Disponíveis</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">Categorias</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html" class="active">Início</a></li>
+            <li><a href="sedan.html">Frota</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="sobre.html">Contactos</a></li>
+            <li><a href="https://wa.me/244958480438" class="btn-cta-nav" target="_blank">
+                <i class="fab fa-whatsapp"></i> Consultor VIP
+            </a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="container hero-content">
+            <span class="hero-badge" data-aos="fade-down">
+                <i class="fas fa-crown"></i> Experiência de Elite
+            </span>
+            <h1 data-aos="fade-right">A MAIOR FROTA<br><span>PREMIUM DE ANGOLA</span></h1>
+            <p data-aos="fade-left">Mais de 48 veículos de luxo, supercarros e SUVs disponíveis para test drive em Luanda.</p>
+            <div data-aos="fade-up">
+                <a href="sedan.html" class="btn-primary">
+                    <i class="fas fa-car"></i> Explorar Frota
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="container">
+        <div class="stats-bar" data-aos="fade-up">
+            <div class="stats-item">
+                <div class="stats-number">48+</div>
+                <div class="stats-label">Veículos Premium</div>
+            </div>
+            <div class="stats-item">
+                <div class="stats-number">15+</div>
+                <div class="stats-label">Marcas de Luxo</div>
+            </div>
+            <div class="stats-item">
+                <div class="stats-number">24/7</div>
+                <div class="stats-label">Suporte VIP</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="container" id="sobre">
+        <div class="filter-section">
+            <h2 class="filter-title" data-aos="fade-down">SOBRE <span style="color: var(--primary);">NÓS</span></h2>
+            <p class="filter-subtitle" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+                A Diogo Drive Experience é referência em Angola no segmento de veículos premium. 
+                Oferecemos uma experiência única de test drive com a mais exclusiva frota do país.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="container" id="frota">
+        <div class="filter-section">
+            <h2 class="filter-title" data-aos="fade-down">FROTA <span style="color: var(--primary);">PREMIUM</span></h2>
+            <p class="filter-subtitle" data-aos="fade-up">Selecione a categoria do veículo dos seus sonhos</p>
+            
+            <div class="filter-tabs" data-aos="fade-up">
+                <button class="tab-btn active" onclick="filtrarCarros('todos', this)">Todos</button>
+                <button class="tab-btn" onclick="filtrarCarros('SUV Performance', this)">SUVs</button>
+                <button class="tab-btn" onclick="filtrarCarros('Supercar', this)">Supercarros</button>
+                <button class="tab-btn" onclick="filtrarCarros('Luxo', this)">Luxo</button>
+                <button class="tab-btn" onclick="filtrarCarros('Esportivo', this)">Esportivos</button>
+                <button class="tab-btn" onclick="filtrarCarros('Executivo', this)">Executivos</button>
+            </div>
+        </div>
+
+        <!-- Car Grid -->
+        <div class="car-grid" id="carGrid"></div>
+    </section>
+
+    <!-- Modal de Agendamento -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="fecharModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-media" id="modalImg"></div>
+            <div class="modal-content">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-category" id="modalCategory"></p>
+                <p class="modal-price" id="modalPrice"></p>
+                
+                <div class="form-group">
+                    <label>Seu Nome Completo</label>
+                    <input type="text" id="userName" class="form-control" placeholder="Ex: João Manuel" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Telefone para Contacto</label>
+                    <input type="tel" id="userPhone" class="form-control" placeholder="9XXXXXXXX" required inputmode="numeric">
+                </div>
+                
+                <div class="form-group">
+                    <label>Data Preferencial</label>
+                    <input type="date" id="reserveDate" class="form-control" required>
+                </div>
+                
+                <button class="btn-book btn-whatsapp" onclick="enviarWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> Confirmar no WhatsApp
+                </button>
+                
+                <p class="modal-note">
+                    <i class="fas fa-info-circle"></i> 
+                    Você será redirecionado para o WhatsApp do consultor
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="toastNotification">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner"></div>
+
+    <!-- Footer -->
+    <footer id="contactos">
+        <div class="container">
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+            
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="sedan.html">Frota</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="sobre.html">Contactos</a>
+            </div>
+            
+            <p class="copyright">
+                &copy; 2026 Diogo Drive Experience Angola. Todos os direitos reservados.<br>
+                Luanda, Popula - Angola
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializar AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50,
+            disable: window.innerWidth < 768
+        });
+
+        // ===== TODOS OS CARROS DA FROTA =====
+        const frota = [
+            // SUVs Performance
+            { id: 17, marca: 'Toyota', modelo: 'Granvia', cat: 'VAN Executive', motor: ' 1.5 L Gasóleo', cv: '100cv', zero_cem: '15.9s', img: 'https://tse4.mm.bing.net/th/id/OIP.SYoLJDDomsFvqqBbH6511AHaES?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '800.000' },
+            { id: 49, marca: 'Suzuki', modelo: 'S-Presso', cat: 'Popular', motor: 'Caixa :Manual Gasolina', cv: '120cv', zero_cem: '14.5s', img: 'https://superauto.co.ao/wp-content/uploads/2024/12/suzuki-spresso-2024.jpg', preco: '25.000' },
+            
+            // Audi
+            { id: 18, marca: 'Nissan', modelo: 'Patrol', cat: 'Suv Perfomance', motor: 'V8', cv: '200cv', zero_cem: '5.7s', img: 'https://media.citizen.co.za/wp-content/uploads/2024/10/240904-00_7th_Patrol_01.jpg', preco: '300.000' },
+            
+            // BMW
+            { id: 19, marca: 'Toyota', modelo: 'Hilux', cat: 'Pickup', motor: 'V8 Caixa:automática', cv: '210cv', zero_cem: '12.9s', img: 'https://th.bing.com/th/id/OIP.7_Sqs87vReX0um_z8J4VmwAAAA?w=319&h=180&c=7&r=0&o=7&pid=1.7&rm=3', preco: '90.000' },
+            { id: 20, marca: 'Jetour', modelo: 'Dashing', cat: 'SUV', motor: 'Caixa automática', cv: '136cv', zero_cem: '9.8s', img: 'https://revoshop.com.pe/wp-content/uploads/elementor/thumbs/DASHING_azul-qbncazdlo1rpkr91mqu0nui9geoaiyburyar8ueaa0.webp', preco: '85.000' },
+            { id: 62, marca: 'Toyota', modelo: 'Fortuner SR5', cat: 'SUV', motor: 'V6 turbo', cv: '230cv', zero_cem: '7.9s', img: 'https://vehiclerumors.com/wp-content/uploads/2024/06/Toyota-Fortuner-2-768x463.jpg', preco: '120.000' },
+            
+            // Mercedes
+            { id: 21, marca: 'Hyundai', modelo: 'Sonata', cat: 'Esportivo', motor: '.3.2', cv: '250cv', zero_cem: '8.4s', img: 'https://images.hgmsites.net/hug/2025-hyundai-sonata_100936818_h.webp', preco: '90.000' },
+            { id: 44, marca: 'Mustang', modelo: 'Shelby', cat: 'Supercar', motor: 'V6 Biturbo', cv: '485cv', zero_cem: '4.5s', img: 'https://static1.topspeedimages.com/wordpress/wp-content/uploads/2023/02/2022-ford-mustang-shelby-gt-500-mecum-main.jpg', preco: '250.000' },
+            { id: 50, marca: 'Kia', modelo: 'K7', cat: 'Esporivo', motor: 'V6 Gasolina', cv: '232cv', zero_cem: '5.8s', img: 'https://s1.cdn.autoevolution.com/images/gallery/KIA-K7---Cadenza-5605_8.jpg', preco: '150.000' },
+            
+            // Cadillac
+            { id: 22, marca: 'Hyundai', modelo: 'Palisade', cat: 'SUV', motor: 'V6 Caixa: automática', cv: '320cv', zero_cem: '9.7s', img: 'https://static0.carbuzzimages.com/wordpress/wp-content/uploads/gallery-images/original/1027000/400/1027421.jpg', preco: '200.000' },
+            
+            // Nissan
+            { id: 26, marca: 'Toyota', modelo: 'RUSH', cat: 'SUV', motor: 'Caixa Automática', cv: '120cv', zero_cem: '20.9s', img: 'https://vehiclerumors.com/wp-content/uploads/2024/05/Toyota-Rush-3.jpg', preco: '130.000' },
+            { id: 37, marca: 'Volvo', modelo: 'XC90 T8', cat: 'SUV', motor: 'V8 Turbo-Charger', cv: '500cv', zero_cem: '5.8s', img: 'https://carvo.ch/assets/images/models/md-436/original/volvo-xc90-t8-plus-dark-awd-anzahlung-36mt-YWCd8EkqwF.png', preco: '600.000' },
+            
+            // Jeep
+            { id: 27, marca: 'Suzuki', modelo: 'Baleno', cat: 'Sedan', motor: 'caixa: Automática', cv: '75cv', zero_cem: '14.5s', img: 'https://tse4.mm.bing.net/th/id/OIP.qBCM4E2DKaeGbGxaNGQgiAHaER?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '30.000' },
+            
+            // Renault
+            { id: 28, marca: 'Renault', modelo: 'Duster 2020', cat: 'SUV Performance', motor: '1.3 Turbo', cv: '170cv', zero_cem: '9.2s', img: 'https://1.bp.blogspot.com/-bOzcHvbh3uc/XSRaRNO10OI/AAAAAAAAVlE/KaFvGzxczkU5A7JM902co_SZR_I0NjDFQCLcBGAs/s1600/Novo-Renault-Duster-2020%2B%25287%2529.jpg', preco: '60.000' },
+            
+            // Rolls Royce
+            { id: 29, marca: 'Wolksvagen', modelo: 'Jetta', cat: 'Sedan', motor: 'Caixa :automática ', cv: '371cv', zero_cem: '6.8s', img: 'https://images.dealer.com/ddc/vehicles/2024/Volkswagen/Jetta%20GLI/Sedan/color/Deep%20Black%20Pearl-2T2T-18,18,20-640-en_US.jpg', preco: '75.000' },
+            
+            // Range Rover
+            { id: 39, marca: 'Chevrolet', modelo: 'Tahoe 2024', cat: 'SUV Performance', motor: '3.0 MHEV', cv: '400cv', zero_cem: '5.8s', img: 'https://hips.hearstapps.com/hmg-prod/images/2022-chevrolet-tahoe-high-country-101-1632768171.jpg?crop=0.643xw:0.543xh;0.207xw,0.315xh&resize=1200:*', preco: '700.000' },
+            { id: 53, marca: 'Audi', modelo: 'RS Q 8', cat: 'SUV Performance', motor: '5.0 Supercharged', cv: '675cv', zero_cem: '4.5s', img: 'https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/06/a242699_large.jpg', preco: '1.000.000' },
+            
+            // Porsche
+            { id: 47, marca: 'Toyota', modelo: 'LX ', cat: 'SUV', motor: 'V6', cv: '525cv', zero_cem: '17.2s', img: 'https://www.dubicars.com/images/ee5a4a/fw_1300x760/najem-motors-fze/1cbe9ef2-b029-466f-8449-27ee5e17e401.jpg', preco: '320.000' },
+            { id: 59, marca: 'Mitsubish', modelo: 'L200', cat: 'Pikcup', motor: '3.8 Boxer', cv: '200cv', zero_cem: '19.7s', img: 'https://www.dubicars.com/images/979b97/w_1300x760/new-auto-fzco/fe5fac94-7cd4-46ef-9e02-c8331577de48.jpg', preco: '100.000' },
+            { id: 60, marca: 'Ford', modelo: 'F150', cat: 'Pickup', motor: 'V8 4.4 Boxer', cv: '500cv', zero_cem: '5.6s', img: 'https://www.vdm.ford.com/content/dam/na/ford/en_us/images/f-150/2025/jellybeans/F150_Jelly_Platinum1.png', preco: '2.000.000' },
+            
+            // Ferrari
+            { id: 52, marca: 'Ford', modelo: 'Explorer', cat: 'SUV', motor: 'V8', cv: '315cv', zero_cem: '9.3s', img: 'https://tse3.mm.bing.net/th/id/OIP.FySAFOyduXpVl0JxdftnLQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '400.000' },
+            
+            // Toyota
+            { id: 42, marca: 'Dodge', modelo: 'Challenger', cat: 'Supercar', motor: 'V8', cv: '750cv', zero_cem: '3.2s', img: 'https://s.hdnux.com/photos/01/31/41/13/23466733/3/rawImage.jpg', preco: '800.000' },
+            { id: 43, marca: 'Mercedes', modelo: 'Class S', cat: 'Sedan', motor: 'V8 Biturbo', cv: '409cv', zero_cem: '6.7s', img: 'https://tse3.mm.bing.net/th/id/OIP.bVyap-jaK1LhKvSO2WnqWwHaDV?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '400.000' },
+            { id: 68, marca: 'Wolksvagen', modelo: 'GTI 2026', cat: 'Esportivo', motor: '2.8 ', cv: '204cv', zero_cem: '6.2s', img: 'https://th.bing.com/th/id/OIP.rB4U7GkwShWMp4HhBpf2wAHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3', preco: '270.000' },
+            { id: 69, marca: 'Hyundai', modelo: 'Santa fe', cat: 'Suv', motor: '1.6 Turbo', cv: '300cv', zero_cem: '10.2s', img: 'https://tse4.mm.bing.net/th/id/OIP.17Q7cyelE8LMGp0YG-QzdAHaEn?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '150.000' },
+            
+            // KIA
+            { id: 54, marca: 'Hyundai', modelo: 'Tucson', cat: 'SUV', motor: 'V6 3.3', cv: '270cv', zero_cem: '15.9s', img: 'https://tse1.mm.bing.net/th/id/OIP.X3-x3TKMmBcit-ZtsYk9owHaEG?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '200.000' },
+            
+            // Suzuki
+            { id: 48, marca: 'Suzuki', modelo: 'Fronx', cat: 'SUV Performance', motor: '1.5', cv: '102cv', zero_cem: '16.0s', img: 'https://tse2.mm.bing.net/th/id/OIP.ZbiXZB5QjyaxxBIMKrIpywHaEd?rs=1&pid=ImgDetMain&o=7&rm=3', preco: '150.000' },
+            
+            // Land Rover
+            { id: 56, marca: 'Toyota', modelo: 'corola', cat: 'Sedan', motor: '1.5 caixa :automática', cv: '100cv', zero_cem: '6.1s', img: 'https://images.carexpert.com.au/resize/3000/-/app/uploads/2024/02/Toyota-Corolla-Sedan-ZR-Hybrid-MY23-Stills-20.jpg', preco: '370.000' },
+            
+            // Jetour
+            { id: 57, marca: 'Chery', modelo: 'Tiggo 7', cat: 'SUV Performance', motor: '2.0 Turbo', cv: '80cv', zero_cem: '9.1s', img: 'https://images.carexpert.com.au/resize/800/-/cms/v1/media/2025-08-chery-tiggo-7-facelift-5.jpg', preco: '250.000' },
+            
+            // Dodge
+            { id: 33, marca: 'Toyota', modelo: 'staria', cat: 'VAN', motor: 'Caixa:automática', cv: '78cv', zero_cem: '20.5s', img: 'https://images.carexpert.com.au/resize/800/-/cms/v1/media/2024-hyundai-staria-primary-image.png', preco: '390.000' },
+        ];
+
+        let carroSelecionado = null;
+        const modal = document.getElementById('bookingModal');
+
+        // ===== RENDERIZAR CARROS =====
+        function renderizarCarros(filtro = 'todos') {
+            const grid = document.getElementById('carGrid');
+            grid.innerHTML = '';
+
+            const carrosFiltrados = filtro === 'todos' 
+                ? frota 
+                : frota.filter(c => c.cat === filtro);
+
+            if (carrosFiltrados.length === 0) {
+                grid.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-car"></i>
+                        <h3>Nenhum veículo encontrado nesta categoria</h3>
+                    </div>
+                `;
+                return;
+            }
+
+            carrosFiltrados.forEach(carro => {
+                const card = document.createElement('div');
+                card.className = 'car-card';
+                card.setAttribute('data-categoria', carro.cat);
+                card.setAttribute('data-aos', 'fade-up');
+                card.onclick = (e) => {
+                    if (!e.target.closest('.btn-book')) {
+                        abrirModal(carro.id);
+                    }
+                };
+                card.innerHTML = `
+                    <div class="car-image-box">
+                        <div class="price-tag">Kz ${carro.preco} / dia</div>
+                        <div class="car-image" style="background-image: url('${carro.img}')"></div>
+                        <div class="car-overlay">
+                            <span>Clique para detalhes</span>
+                        </div>
+                    </div>
+                    <div class="car-details">
+                        <span class="car-category">${carro.cat}</span>
+                        <h3 class="car-name">${carro.marca} ${carro.modelo}</h3>
+                        <div class="car-specs">
+                            <div class="spec-item"><i class="fas fa-bolt"></i> ${carro.cv}</div>
+                            <div class="spec-item"><i class="fas fa-gauge-high"></i> ${carro.zero_cem}</div>
+                            <div class="spec-item"><i class="fas fa-cogs"></i> ${carro.motor}</div>
+                            <div class="spec-item"><i class="fas fa-shield-halved"></i> Blindado</div>
+                        </div>
+                        <button class="btn-book" onclick="event.stopPropagation(); abrirModal(${carro.id})">
+                            <i class="fas fa-calendar-check"></i> Agendar Test Drive
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            // Atualizar contador
+            const totalElement = document.getElementById('totalCarros');
+            if (totalElement) {
+                totalElement.innerText = carrosFiltrados.length;
+            }
+        }
+
+        // ===== FILTRAR CARROS =====
+        function filtrarCarros(categoria, botao) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            botao.classList.add('active');
+            renderizarCarros(categoria);
+            
+            // Fechar mobile menu se aberto
+            if (mobileMenu.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+        }
+
+        // ===== ABRIR MODAL =====
+        function abrirModal(id) {
+            carroSelecionado = frota.find(c => c.id === id);
+            
+            document.getElementById('modalTitle').innerText = `${carroSelecionado.marca} ${carroSelecionado.modelo}`;
+            document.getElementById('modalCategory').innerText = carroSelecionado.cat;
+            document.getElementById('modalPrice').innerHTML = `<i class="fas fa-tag"></i> Kz ${carroSelecionado.preco} / dia`;
+            document.getElementById('modalImg').style.backgroundImage = `url('${carroSelecionado.img}')`;
+            
+            // Data mínima = hoje
+            const hoje = new Date().toISOString().split('T')[0];
+            document.getElementById('reserveDate').min = hoje;
+            
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // ===== FECHAR MODAL =====
+        function fecharModal() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            document.getElementById('userName').value = '';
+            document.getElementById('userPhone').value = '';
+            document.getElementById('reserveDate').value = '';
+        }
+
+        // ===== ENVIAR PARA WHATSAPP =====
+        function enviarWhatsApp() {
+            const nome = document.getElementById('userName').value.trim();
+            const telefone = document.getElementById('userPhone').value.trim();
+            const data = document.getElementById('reserveDate').value;
+            
+            if(!nome || !telefone || !data) {
+                mostrarToast('Por favor, preencha todos os campos', 'error');
+                return;
+            }
+            
+            // Validar telefone (formato angolano)
+            if (!/^[9][0-9]{8}$/.test(telefone)) {
+                mostrarToast('Telefone inválido! Formato: 9XXXXXXXX', 'error');
+                return;
+            }
+
+            const dataFormatada = new Date(data).toLocaleDateString('pt-PT');
+            const mensagem = `Olá Diogo Drive Angola! 👋%0A%0A` +
+                `Meu nome é *${nome}*.%0A` +
+                `Telefone: ${telefone}%0A%0A` +
+                `Gostaria de agendar um Test Drive Premium:%0A%0A` +
+                `🚗 Veículo: *${carroSelecionado.marca} ${carroSelecionado.modelo}*%0A` +
+                `📅 Data pretendida: *${dataFormatada}*%0A%0A` +
+                `Aguardo confirmação da disponibilidade.`;
+
+            const numero = "244958480438";
+            
+            mostrarToast('Redirecionando para WhatsApp...', 'success');
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/${numero}?text=${mensagem}`, '_blank');
+                fecharModal();
+            }, 1000);
+        }
+
+        // ===== TOAST NOTIFICATION =====
+        function mostrarToast(mensagem, tipo = 'success') {
+            const toast = document.getElementById('toastNotification');
+            const toastMessage = document.getElementById('toastMessage');
+            
+            toastMessage.innerText = mensagem;
+            toast.style.backgroundColor = tipo === 'success' ? '#25D366' : '#e63946';
+            toast.style.display = 'flex';
+            toast.style.alignItems = 'center';
+            toast.style.gap = '10px';
+            
+            setTimeout(() => {
+                toast.style.display = 'none';
+            }, 3000);
+        }
+
+        // ===== MOBILE MENU =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        function toggleMobileMenu() {
+            mobileMenuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : 'auto';
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Fechar mobile menu ao clicar em um link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                toggleMobileMenu();
+            });
+        });
+
+        // ===== HEADER SCROLL EFFECT =====
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ===== MÁSCARA DE TELEFONE =====
+        document.getElementById('userPhone')?.addEventListener('input', function(e) {
+            let valor = e.target.value.replace(/\D/g, '');
+            if (valor.length > 9) valor = valor.slice(0, 9);
+            e.target.value = valor;
+        });
+
+        // ===== FECHAR MODAL COM ESC =====
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.style.display === 'flex') {
+                fecharModal();
+            }
+        });
+
+        // ===== FECHAR MODAL CLICANDO FORA =====
+        window.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                fecharModal();
+            }
+        });
+
+        // ===== SCROLL SUAVE PARA ÂNCORAS =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = document.getElementById('navbar').offsetHeight;
+                    const targetPosition = target.offsetTop - headerHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Atualizar link ativo
+                    document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                    
+                    // Fechar mobile menu se aberto
+                    if (mobileMenu.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                }
+            });
+        });
+
+        // ===== DETECTAR SEÇÃO ATIVA NO SCROLL =====
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const scrollPosition = window.scrollY + document.getElementById('navbar').offsetHeight + 50;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionBottom = sectionTop + section.offsetHeight;
+                
+                if (scrollPosition >= sectionTop && scrollPosition <= sectionBottom) {
+                    const id = section.getAttribute('id');
+                    document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        // ===== INICIALIZAR =====
+        renderizarCarros('todos');
+    </script>
+</body>
+</html>
